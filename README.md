@@ -5,7 +5,7 @@ This project focuses on clean UI design, responsiveness, and user-friendly inter
 
 🚀 Live Demo
 
-👉 https://codeby-amirali.github.io/responsive-restaurant-website/
+👉 https://codeby-amirali.github.io/Responsive-multipage-ecommerce-shopping-website/
 
 📌 Features
 
